@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>admission-form</title>
+    <link rel="stylesheet" href="admission-form.css">
+</head>
+<body>
+        <section class="bca-web-content">
+    <div class="login-container">
+        <div class="login-box" style="max-width: 600px;">
+            <h2 class="section-title" style="color: #def301; border: none;">Admission Form 2026</h2>
+            <p>Please fill out the form below to start your journey with Veda Degree College.<br>
+               Ensure all details match your official documents for successful verification.<br></p>
+            
+            <form class="admission-form">
+                <div class="input-group">
+                    <input type="text" id="studentName" required>
+                    <label>Full Name</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label>Email Address</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="tel" id="phone" required>
+                    <label>Phone Number</label>
+                </div>
+
+                <div class="input-group">
+                    <select id="course" required style="width: 100%; background: transparent; color: white; border: none; border-bottom: 2px solid white; padding: 10px 0;">
+                        <option value="" disabled selected style="color: black;">Select Course</option>
+                        <option value="bca" style="color: black;">BCA (Computer Applications)</option>
+                        <option value="bsc" style="color: black;">B.Sc (Computer Science)</option>
+                        <option value="bcom" style="color: black;">B.Com (General/Computer)</option>
+                    </select>
+                </div>
+
+                <div class="input-group" style="margin-top: 20px;">
+                    <input type="text" id="parentName" required>
+                    <label>Father/Guardian Name</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="address" required>
+                    <label>Permanent Address</label>
+                </div>
+
+                <button type="submit" class="login-btn">Submit Application</button>
+            </form>
+        </div>
+    </div>
+</section>
+<script src="admission.js"></script>
+</body>
+</html>

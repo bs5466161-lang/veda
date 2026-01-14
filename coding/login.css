@@ -1,0 +1,121 @@
+/* Background styling to make the login box pop */
+
+*{
+    background-color: #03321b;
+}
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* The "Glass" Box */
+.login-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    color: white;
+}
+
+.login-box h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #def301; /* Your gold color */
+}
+
+.login-box p {
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Floating Label Input Fields */
+.input-group {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 1rem;
+    color: white;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #ffffff;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 10px 0;
+    pointer-events: none;
+    transition: 0.3s ease all;
+}
+
+/* Interactive label movement */
+.input-group input:focus ~ label,
+.input-group input:valid ~ label {
+    top: -20px;
+    font-size: 0.8rem;
+    color: #def301;
+}
+
+.input-group input:focus {
+    border-bottom: 2px solid #def301;
+}
+
+/* Button with Hover Animation */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #def301;
+    border: none;
+    border-radius: 25px;
+    color: #03321b;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(222, 243, 1, 0.3);
+}
+
+.login-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(222, 243, 1, 0.5);
+    background: #f4ff81;
+}
+
+/* Links and Extras */
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+}
+
+.options a, .signup-link a {
+    color: #def301;
+    text-decoration: none;
+}
+
+.options a:hover { text-decoration: underline; }
+
+.signup-link {
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+.image{
+    border: none;
+}

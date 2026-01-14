@@ -1,0 +1,44 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+.uni-header {
+    display: flex;
+    align-items: center;     
+    justify-content: center;  
+    padding: 20px 40px;
+    background-color: #ffffff;
+    border-bottom: 5px solid #803100; 
+    background-color: #03321b;
+}
+
+
+.logo-box {
+    flex: 0 0 150px; 
+}
+
+.logo-box {
+    text-align: right; 
+}
+
+.logo {
+    max-height: 100px; 
+    width: auto;
+}
+
+
+.title-box {
+    flex: 1;        
+    text-align: center; 
+}
+
+.title-box h1 {
+    color: #def301;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0;
+}
